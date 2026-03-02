@@ -1,0 +1,84 @@
+body{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: 'Montserrat', 'sans-serif';
+}
+#app{
+    position: relative;
+    width: 414px;
+    height: 420px;
+    display: block;
+    margin: 20px auto;
+    text-align: center;
+    padding: 40px 0px;
+    overflow: hidden;
+    border-radius: 45px;
+    background: linear-gradient(150deg, violet, blue);
+}
+
+#searchBar{
+    display: flex;
+    padding: 0 40px;
+    margin-bottom: 30px;
+}
+#searchBarInput{
+    background:none;
+    border: none;
+    outline: none;
+    width: 90%;
+    color: white;
+    border-bottom: solid 1px lightblue;
+}
+
+input::placeholder{
+    color: white;
+    opacity: 0.6;
+}
+#info{
+    line-height: 0.5rem;
+    color: white;
+
+}
+#cityClass{
+    color: white;
+}
+
+#cityClass h3{
+    font-size: 40px;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin: .6rem;
+}
+
+#description{
+    text-transform: uppercase;
+    color: white;
+}
+
+#temp{
+    color: white;
+    font-size: 30px;
+    margin-top: 20px;
+}
+#searchIcon{
+    border: none;
+    background: transparent;
+    color: white;
+    font-size: 1.5rem;
+}
+
+#extraInfo{
+    position: absolute;
+    bottom: 5px; 
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    color: white;
+    padding-bottom: 30px;
+}
+
+.extraInfo, h5{
+    font-size: 1.1rem;
+    text-transform: uppercase;
+}
